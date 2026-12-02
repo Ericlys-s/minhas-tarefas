@@ -1,11 +1,35 @@
-# Sample Snack app
+# Minhas Tarefas
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Aplicativo mobile em React Native (Expo Snack) para gerenciar uma lista de
+tarefas. Usa **SQLite** (`expo-sqlite`) para guardar as tarefas no próprio
+dispositivo.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## Funcionalidades
+- Cadastrar tarefas
+- Listar tarefas
+- Marcar como concluída
+- Excluir tarefas
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## Telas
+- **Tarefas:** lista as tarefas salvas no banco.
+- **Nova Tarefa:** cadastro de uma nova tarefa.
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## Tecnologias
+React Native, Expo (SDK 54), expo-sqlite, React Navigation (native-stack).
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## Observações
+- O projeto foi desenvolvido no SDK 54 do Expo Snack. O Expo Go precisa ser
+  compatível com esse SDK para abrir o app no celular.
+- No celular, as tarefas são gravadas em SQLite. Na prévia web do Snack, o
+  `expo-sqlite` (suporte em alpha) não inicializa, então a web usa uma lista
+  em memória apenas para demonstração.
+- Não foi possível validar o SQLite em um dispositivo real durante o
+  desenvolvimento, por incompatibilidade de versão do Expo Go.
+- O recurso SQLite não solicita permissões ao usuário, então não há tratamento
+  de permissão negada.
+
+## Link do Snack
+https://snack.expo.dev/@ericlyss/minhas-tarefas
+
+## Autor
+Ericlys Severino
